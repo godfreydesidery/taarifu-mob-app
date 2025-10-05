@@ -1,0 +1,27 @@
+# Taarifu Mobile App
+
+A Flutter mobile application for Taarifu.
+
+## Getting Started
+
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
+
+## Running the App
+
+1. Make sure you have Flutter installed on your system
+2. Run `flutter pub get` to install dependencies
+3. Run `flutter run` to start the app
+
+## Project Structure
+
+- `lib/main.dart` - Main application entry point
+- `pubspec.yaml` - Project dependencies and configuration
